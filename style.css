@@ -1269,8 +1269,6 @@ img {
   box-shadow: var(--box-shadow);
 }
 .contact .contact-box i {
-  grid-column: 1;
-  grid-row: 1 / span 2;
   display: grid;
   place-items: center;
   width: 3.2rem;
